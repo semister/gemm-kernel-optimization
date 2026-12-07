@@ -1,0 +1,32 @@
+{
+  "1/fused": {
+    "median_ms": 0.254511995,
+    "min_ms": 0.24742401,
+    "max_ms": 0.86944002
+  },
+  "1/cublas_bias_silu_split": {
+    "median_ms": 0.25745598999999997,
+    "min_ms": 0.240512,
+    "max_ms": 0.43728
+  },
+  "2/cublas_bias_silu_split": {
+    "median_ms": 0.268480005,
+    "min_ms": 0.250976,
+    "max_ms": 0.405312
+  },
+  "2/fused": {
+    "median_ms": 0.349968,
+    "min_ms": 0.33756801,
+    "max_ms": 0.41648
+  },
+  "3/fused": {
+    "median_ms": 0.340719995,
+    "min_ms": 0.3312,
+    "max_ms": 0.439008
+  },
+  "3/cublas_bias_silu_split": {
+    "median_ms": 0.255568,
+    "min_ms": 0.248192,
+    "max_ms": 0.68038398
+  }
+}
