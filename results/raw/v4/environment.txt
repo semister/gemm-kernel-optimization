@@ -1,0 +1,10 @@
+Started (UTC): 2026-12-01T14:06:50.438925+00:00
+Suite: smoke
+Command template: build/gemm_bench --shape M N K --warmup 3 --iterations 5 --batches 5 --algorithm v3-2x4,v3-4x4,v4,cublas
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU
+Memory (MiB): 12203
+Compute capability: 12.0
+SM count: 36
+CUDA driver API version: 13040
+CUDA runtime version: 12080
+cuBLAS version: 120805

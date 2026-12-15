@@ -1,0 +1,11 @@
+Started (UTC): 2026-12-01T14:20:24.961312+00:00
+Suite: full
+Command template: build/gemm_bench --shape M N K --warmup 3 --iterations 5 --batches 7 --algorithm v7-split,v7-fused
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU
+Memory (MiB): 12203
+Compute capability: 12.0
+SM count: 36
+L2 cache (bytes): 33554432
+CUDA driver API version: 13040
+CUDA runtime version: 12080
+cuBLAS version: 120805

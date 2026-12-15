@@ -1,0 +1,256 @@
+
+Fatbin ptx code:
+================
+arch = sm_120
+code version = [8,7]
+host = linux
+compile_size = 64bit
+compressed
+identifier = /workspace/gemm-kernel-optimization/src/benchmark.cu
+ptxasOptions =  --generate-line-info
+
+Fatbin elf code:
+================
+arch = sm_120
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = /workspace/gemm-kernel-optimization/src/benchmark.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0
+ Function (anonymous namespace)::independent_fp32_fma(float*):
+  REG:22 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:904 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function (anonymous namespace)::streaming_copy(float4 const*, float4*, int):
+  REG:18 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:916 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function (anonymous namespace)::init_copy_input(unsigned int*, int):
+  REG:12 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:908 TEXTURE:0 SURFACE:0 SAMPLER:0
+
+Fatbin ptx code:
+================
+arch = sm_120
+code version = [8,7]
+host = linux
+compile_size = 64bit
+compressed
+identifier = /workspace/gemm-kernel-optimization/src/kernels/v0_naive.cu
+ptxasOptions =  --generate-line-info
+
+Fatbin elf code:
+================
+arch = sm_120
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = /workspace/gemm-kernel-optimization/src/kernels/v0_naive.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0
+ Function (anonymous namespace)::naive_gemm_kernel(Shape, float const*, float const*, float*):
+  REG:38 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0
+
+Fatbin ptx code:
+================
+arch = sm_120
+code version = [8,7]
+host = linux
+compile_size = 64bit
+compressed
+identifier = /workspace/gemm-kernel-optimization/src/kernels/v1_coalesced.cu
+ptxasOptions =  --generate-line-info
+
+Fatbin elf code:
+================
+arch = sm_120
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = /workspace/gemm-kernel-optimization/src/kernels/v1_coalesced.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0
+ Function (anonymous namespace)::coalesced_gemm_kernel(Shape, float const*, float const*, float*):
+  REG:38 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0
+
+Fatbin ptx code:
+================
+arch = sm_120
+code version = [8,7]
+host = linux
+compile_size = 64bit
+compressed
+identifier = /workspace/gemm-kernel-optimization/src/kernels/v2_shared_memory.cu
+ptxasOptions =  --generate-line-info
+
+Fatbin elf code:
+================
+arch = sm_120
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = /workspace/gemm-kernel-optimization/src/kernels/v2_shared_memory.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0
+ Function void (anonymous namespace)::shared_gemm_kernel<32>(Shape, float const*, float const*, float*):
+  REG:38 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function void (anonymous namespace)::shared_gemm_kernel<16>(Shape, float const*, float const*, float*):
+  REG:40 STACK:0 SHARED:3072 LOCAL:0 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function void (anonymous namespace)::shared_gemm_kernel<8>(Shape, float const*, float const*, float*):
+  REG:40 STACK:0 SHARED:1536 LOCAL:0 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0
+
+Fatbin ptx code:
+================
+arch = sm_120
+code version = [8,7]
+host = linux
+compile_size = 64bit
+compressed
+identifier = /workspace/gemm-kernel-optimization/src/kernels/v3_register_tiling.cu
+ptxasOptions =  --generate-line-info
+
+Fatbin elf code:
+================
+arch = sm_120
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = /workspace/gemm-kernel-optimization/src/kernels/v3_register_tiling.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0
+ Function void (anonymous namespace)::register_gemm_kernel<4>(Shape, float const*, float const*, float*):
+  REG:56 STACK:0 SHARED:5120 LOCAL:0 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function void (anonymous namespace)::register_gemm_kernel<2>(Shape, float const*, float const*, float*):
+  REG:48 STACK:0 SHARED:4096 LOCAL:0 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0
+
+Fatbin ptx code:
+================
+arch = sm_120
+code version = [8,7]
+host = linux
+compile_size = 64bit
+compressed
+identifier = /workspace/gemm-kernel-optimization/src/kernels/v4_vectorized.cu
+ptxasOptions =  --generate-line-info
+
+Fatbin elf code:
+================
+arch = sm_120
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = /workspace/gemm-kernel-optimization/src/kernels/v4_vectorized.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0
+ Function void (anonymous namespace)::vectorized_gemm_kernel<true>(Shape, float const*, float const*, float const*, float*):
+  REG:61 STACK:0 SHARED:5120 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function void (anonymous namespace)::vectorized_gemm_kernel<false>(Shape, float const*, float const*, float const*, float*):
+  REG:61 STACK:0 SHARED:5120 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0
+
+Fatbin ptx code:
+================
+arch = sm_120
+code version = [8,7]
+host = linux
+compile_size = 64bit
+compressed
+identifier = /workspace/gemm-kernel-optimization/src/kernels/v5_double_buffer.cu
+ptxasOptions =  --generate-line-info
+
+Fatbin elf code:
+================
+arch = sm_120
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = /workspace/gemm-kernel-optimization/src/kernels/v5_double_buffer.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0
+ Function void (anonymous namespace)::double_buffer_gemm_kernel<false>(Shape, float const*, float const*, float*):
+  REG:66 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function void (anonymous namespace)::double_buffer_gemm_kernel<true>(Shape, float const*, float const*, float*):
+  REG:66 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0
+
+Fatbin ptx code:
+================
+arch = sm_120
+code version = [8,7]
+host = linux
+compile_size = 64bit
+compressed
+identifier = /workspace/gemm-kernel-optimization/src/kernels/v6_tensor_core.cu
+ptxasOptions =  --generate-line-info
+
+Fatbin elf code:
+================
+arch = sm_120
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = /workspace/gemm-kernel-optimization/src/kernels/v6_tensor_core.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0
+ Function void (anonymous namespace)::wmma_gemm_kernel<__nv_bfloat16>(Shape, __nv_bfloat16 const*, __nv_bfloat16 const*, float*):
+  REG:42 STACK:0 SHARED:7168 LOCAL:0 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function void (anonymous namespace)::wmma_gemm_kernel<__half>(Shape, __half const*, __half const*, float*):
+  REG:38 STACK:0 SHARED:7168 LOCAL:0 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0
+
+Fatbin ptx code:
+================
+arch = sm_120
+code version = [8,7]
+host = linux
+compile_size = 64bit
+compressed
+identifier = /workspace/gemm-kernel-optimization/src/kernels/v7_fused_epilogue.cu
+ptxasOptions =  --generate-line-info
+
+Fatbin elf code:
+================
+arch = sm_120
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = /workspace/gemm-kernel-optimization/src/kernels/v7_fused_epilogue.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0
+ Function (anonymous namespace)::silu_kernel(float*, unsigned long):
+  REG:20 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:912 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function (anonymous namespace)::bias_kernel(float*, float const*, int, unsigned long):
+  REG:20 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:928 TEXTURE:0 SURFACE:0 SAMPLER:0
+
+Fatbin ptx code:
+================
+arch = sm_120
+code version = [8,7]
+host = linux
+compile_size = 64bit
+compressed
+identifier = /workspace/gemm-kernel-optimization/src/cublas_baseline.cu
+ptxasOptions =  --generate-line-info
+
+Fatbin elf code:
+================
+arch = sm_120
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = /workspace/gemm-kernel-optimization/src/cublas_baseline.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0

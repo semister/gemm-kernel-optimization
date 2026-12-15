@@ -1,0 +1,115 @@
+==PROF== Connected to process 363 (/tmp/gemm-ncu-f5_u9sqa/gemm_bench)
+==PROF== Profiling "naive_gemm_kernel": 0%....50%....100% - 9 passes
+algorithm,m,n,k,batch,warmup,iterations,elapsed_ms,latency_ms,tflops,checked_elements,max_abs_error,max_normalized_error
+v0_naive,256,256,256,1,1,1,0.1184960008,0.1184960008,0.2831693203,128,3.678754553e-06,0.03814029084
+==PROF== Disconnected from process 363
+[363] gemm_bench@127.0.0.1
+  <unnamed>::naive_gemm_kernel(Shape, const float *, const float *, float *) (16, 16, 1)x(16, 16, 1), Context 1, Stream 13, Device 0, CC 12.0
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- ------------
+    Metric Name             Metric Unit Metric Value
+    ----------------------- ----------- ------------
+    DRAM Frequency                  Ghz         8.99
+    SM Frequency                    Ghz         1.42
+    Elapsed Cycles                cycle       296865
+    Memory Throughput                 %        83.79
+    DRAM Throughput                   %         0.88
+    Duration                         us       208.86
+    L1/TEX Cache Throughput           %        96.01
+    L2 Cache Throughput               %         5.46
+    SM Active Cycles              cycle    258999.33
+    Compute (SM) Throughput           %        19.74
+    ----------------------- ----------- ------------
+
+    INF   This workload is utilizing greater than 80.0% of the available compute or memory performance of this device.
+          To further improve performance, work will likely need to be shifted from the most utilized to another unit.
+          Start by analyzing L1 in the Memory Workload Analysis section.
+
+    Section: Launch Statistics
+    -------------------------------- --------------- ---------------
+    Metric Name                          Metric Unit    Metric Value
+    -------------------------------- --------------- ---------------
+    Block Size                                                   256
+    Cluster Scheduling Policy                           PolicySpread
+    Cluster Size                                                   0
+    Function Cache Configuration                     CachePreferNone
+    Grid Size                                                    256
+    Preferred Cluster Size                                         0
+    Registers Per Thread             register/thread              38
+    Shared Memory Configuration Size           Kbyte           16.38
+    Driver Shared Memory Per Block       Kbyte/block            1.02
+    Dynamic Shared Memory Per Block       byte/block               0
+    Static Shared Memory Per Block        byte/block               0
+    # SMs                                         SM              36
+    Stack Size                                                  1024
+    Threads                                   thread           65536
+    # TPCs                                                        18
+    Enabled TPC IDs                                              all
+    Uses Green Context                                             0
+    Waves Per SM                                                1.19
+    -------------------------------- --------------- ---------------
+
+    OPT   Est. Speedup: 50%
+          A wave of thread blocks is defined as the maximum number of blocks that can be executed in parallel on the
+          target GPU. The number of blocks in a wave depends on the number of multiprocessors and the theoretical
+          occupancy of the kernel. This kernel launch results in 1 full waves and a partial wave of 40 thread blocks.
+          Under the assumption of a uniform execution duration of all thread blocks, this partial wave may account for
+          up to 50.0% of the total runtime of this kernel. Try launching a grid with no partial wave. The overall
+          impact of this tail effect also lessens with the number of full waves executed for a grid. See the Hardware
+          Model (https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#metrics-hw-model) description for
+          more details on launch configurations.
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Max Active Clusters                 cluster            0
+    Max Cluster Size                      block            8
+    Overall GPU Occupancy                     %            0
+    Cluster Occupancy                         %            0
+    Block Limit Barriers                  block           24
+    Block Limit SM                        block           24
+    Block Limit Registers                 block            6
+    Block Limit Shared Mem                block           16
+    Block Limit Warps                     block            6
+    Theoretical Active Warps per SM        warp           48
+    Theoretical Occupancy                     %          100
+    Achieved Occupancy                        %        71.98
+    Achieved Active Warps Per SM           warp        34.55
+    ------------------------------- ----------- ------------
+
+    OPT   Est. Local Speedup: 28.02%
+          The difference between calculated theoretical (100.0%) and measured achieved occupancy (72.0%) can be the
+          result of warp scheduling overheads or workload imbalances during the kernel execution. Load imbalances can
+          occur between warps within a block as well as across blocks of the same kernel. See the CUDA Best Practices
+          Guide (https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#occupancy) for more details on
+          optimizing occupancy.
+
+    Section: GPU and Memory Workload Distribution
+    -------------------------- ----------- ------------
+    Metric Name                Metric Unit Metric Value
+    -------------------------- ----------- ------------
+    Average DRAM Active Cycles       cycle        16552
+    Total DRAM Elapsed Cycles        cycle      7510016
+    Average L1 Active Cycles         cycle    258999.33
+    Total L1 Elapsed Cycles          cycle     10683936
+    Average L2 Active Cycles         cycle       262977
+    Total L2 Elapsed Cycles          cycle      4909488
+    Average SM Active Cycles         cycle    258999.33
+    Total SM Elapsed Cycles          cycle     10683936
+    Average SMSP Active Cycles       cycle    258882.59
+    Total SMSP Elapsed Cycles        cycle     42735744
+    -------------------------- ----------- ------------
+
+    OPT   Est. Speedup: 10.17%
+          One or more SMs have a much lower number of active cycles than the average number of active cycles. Maximum
+          instance value is 11.66% above the average, while the minimum instance value is 15.75% below the average.
+    ----- --------------------------------------------------------------------------------------------------------------
+    OPT   Est. Speedup: 10.2%
+          One or more SMSPs have a much lower number of active cycles than the average number of active cycles. Maximum
+          instance value is 11.69% above the average, while the minimum instance value is 15.73% below the average.
+    ----- --------------------------------------------------------------------------------------------------------------
+    OPT   Est. Speedup: 10.17%
+          One or more L1 Slices have a much lower number of active cycles than the average number of active cycles.
+          Maximum instance value is 11.66% above the average, while the minimum instance value is 15.75% below the
+          average.

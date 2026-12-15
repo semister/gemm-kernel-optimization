@@ -1,0 +1,3 @@
+GPU Metrics: None of the installed GPUs are supported:
+	Blackwell GB206 | NVIDIA GeForce RTX 5070 Laptop GPU PCI[0000:01:00.0] - Insufficient privilege, see https://developer.nvidia.com/ERR_NVGPUCTRPERM
+See the user guide: https://docs.nvidia.com/nsight-systems/UserGuide/index.html#gpu-metrics

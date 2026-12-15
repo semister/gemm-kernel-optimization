@@ -1,0 +1,68 @@
+
+Fatbin ptx code:
+================
+arch = sm_120
+code version = [8,7]
+host = linux
+compile_size = 64bit
+compressed
+identifier = /workspace/gemm-kernel-optimization/src/benchmark.cu
+ptxasOptions =  --generate-line-info
+
+Fatbin elf code:
+================
+arch = sm_120
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = /workspace/gemm-kernel-optimization/src/benchmark.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0
+
+Fatbin ptx code:
+================
+arch = sm_120
+code version = [8,7]
+host = linux
+compile_size = 64bit
+compressed
+identifier = /workspace/gemm-kernel-optimization/src/kernels/v0_naive.cu
+ptxasOptions =  --generate-line-info
+
+Fatbin elf code:
+================
+arch = sm_120
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = /workspace/gemm-kernel-optimization/src/kernels/v0_naive.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0
+ Function _ZN44_GLOBAL__N__70e1a0c1_11_v0_naive_cu_970c7bf317naive_gemm_kernelE5ShapePKfS2_Pf:
+  REG:38 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0
+
+Fatbin ptx code:
+================
+arch = sm_120
+code version = [8,7]
+host = linux
+compile_size = 64bit
+compressed
+identifier = /workspace/gemm-kernel-optimization/src/cublas_baseline.cu
+ptxasOptions =  --generate-line-info
+
+Fatbin elf code:
+================
+arch = sm_120
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = /workspace/gemm-kernel-optimization/src/cublas_baseline.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0

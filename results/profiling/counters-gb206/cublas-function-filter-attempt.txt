@@ -1,0 +1,10 @@
+/tmp/gemm-ncu-na5pz3ei/target/linux-desktop-glibc_2_11_3-x64/ncu --kernel-name 'regex:gemm|gemv|Gemm|Gemv' --launch-skip 2 --launch-count 1 --clock-control none --replay-mode kernel --cache-control all --metrics gpu__time_duration.sum,sm__throughput.avg.pct_of_peak_sustained_elapsed,dram__throughput.avg.pct_of_peak_sustained_elapsed,dram__bytes_op_read.sum,dram__bytes_op_write.sum,sm__warps_active.avg.pct_of_peak_sustained_active,launch__registers_per_thread,launch__shared_mem_per_block_allocated,l1tex__t_sectors_pipe_lsu_mem_global_op_ld.sum,l1tex__t_requests_pipe_lsu_mem_global_op_ld.sum,l1tex__t_sectors_pipe_lsu_mem_global_op_st.sum,l1tex__t_requests_pipe_lsu_mem_global_op_st.sum,l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum,l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum,sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_active --csv --page raw --export '/workspace/gemm-kernel-optimization/results/profiling/counters-gb206/1024x1024x1024-cublas' /tmp/gemm-ncu-na5pz3ei/gemm_bench --shape 1024 1024 1024 --algorithm cublas --warmup 1 --iterations 1 --batches 1
+
+==WARNING== Note: Running with unmodified GPU clocks. If not controlled otherwise, profiling results may be inconsistent.
+==PROF== Connected to process 650 (/tmp/gemm-ncu-na5pz3ei/gemm_bench)
+algorithm,m,n,k,batch,warmup,iterations,elapsed_ms,latency_ms,tflops,checked_elements,max_abs_error,max_normalized_error
+cublas_fp32_pedantic,1024,1024,1024,1,1,1,0.1801600009,0.1801600009,11.91986921,128,1.028054265e-05,0.08025379177
+==PROF== Disconnected from process 650
+==WARNING== No kernels were profiled.
+Available Kernels:
+1. Kernel2

@@ -1,0 +1,16 @@
+========= COMPUTE-SANITIZER
+========= Error: Failed to initialize WDDM debugger interface. Please run EnableDebuggerInterface.bat as an administrator
+=========
+========= Error: Device not supported. Please refer to the "Supported Devices" section of the sanitizer documentation
+=========
+PASS both kernels 1x1x1
+PASS both kernels 1x65x37
+PASS both kernels 9x1x33
+PASS both kernels 7x11x1
+PASS both kernels 5x7x3
+PASS both kernels 15x16x17
+PASS both kernels 16x16x16
+PASS both kernels 17x31x19
+PASS both kernels 31x35x23
+PASS both kernels 3x7x4096
+========= ERROR SUMMARY: 2 errors

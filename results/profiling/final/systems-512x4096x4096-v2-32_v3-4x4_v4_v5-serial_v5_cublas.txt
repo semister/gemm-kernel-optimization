@@ -1,0 +1,182 @@
+.tools/nsight/opt/nvidia/nsight-systems/2026.1.3/bin/nsys profile --trace=cuda --sample=none --cpuctxsw=none --stats=true --output results/profiling/final/systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas '/workspace/gemm-kernel-optimization/build/gemm_bench' --shape 512 4096 4096 --warmup 2 --batches 1 --algorithm v2-32,v3-4x4,v4,v5-serial,v5,cublas --iterations 8
+
+algorithm,m,n,k,batch,warmup,iterations,elapsed_ms,latency_ms,tflops,checked_elements,max_abs_error,max_normalized_error
+v2_tile32,512,4096,4096,1,2,8,109.0713272,13.6339159,1.260083259,128,9.592627433e-05,0.20148399
+v3_reg4x4,512,4096,4096,1,2,8,33.59190369,4.198987961,4.091430922,128,9.592627433e-05,0.20148399
+v4_vectorized,512,4096,4096,1,2,8,23.27471924,2.909339905,5.905074603,128,9.592627433e-05,0.20148399
+v5_async_serial,512,4096,4096,1,2,8,23.28463936,2.91057992,5.902558822,128,9.592627433e-05,0.20148399
+v5_double_buffered,512,4096,4096,1,2,8,23.62447929,2.953059912,5.817650064,128,9.592627433e-05,0.20148399
+cublas_fp32_pedantic,512,4096,4096,1,2,8,20.83369637,2.604212046,6.596954811,128,4.917157376e-05,0.1793372192
+Collecting data...
+Generating '/tmp/nsys-report-fcc3.qdstrm'
+
+[1/6] [0%                          ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.nsys-rep
+[1/6] [0%                          ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.nsys-rep
+[1/6] [5%                          ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.nsys-rep
+[1/6] [6%                          ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.nsys-rep
+[1/6] [===========53%              ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.nsys-rep
+[1/6] [========================100%] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.nsys-rep
+[1/6] [========================100%] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.nsys-rep
+
+[2/6] [0%                          ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [1%                          ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [2%                          ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [3%                          ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [4%                          ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [5%                          ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [6%                          ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [7%                          ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [8%                          ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [9%                          ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [10%                         ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [11%                         ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [12%                         ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [13%                         ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [14%                         ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=15%                        ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=16%                        ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=17%                        ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [==18%                       ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [==19%                       ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [==20%                       ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [==21%                       ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [===22%                      ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [===23%                      ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [===24%                      ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [====25%                     ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [====26%                     ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [====27%                     ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [====28%                     ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=====29%                    ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=====30%                    ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=====31%                    ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=====32%                    ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [======33%                   ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [======34%                   ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [======35%                   ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=======36%                  ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=======37%                  ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=======38%                  ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=======39%                  ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [========40%                 ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [========41%                 ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [========42%                 ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=========43%                ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=========44%                ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=========45%                ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=========46%                ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [==========47%               ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [==========48%               ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [==========49%               ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [===========50%              ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [===========51%              ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [===========52%              ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [===========53%              ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [============54%             ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [============55%             ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [============56%             ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [============57%             ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=============58%            ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=============59%            ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=============60%            ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [==============61%           ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [==============62%           ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [==============63%           ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [==============64%           ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [===============65%          ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [===============66%          ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [===============67%          ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [================68%         ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [================69%         ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [================70%         ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [================71%         ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=================72%        ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=================73%        ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=================74%        ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [==================75%       ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [==================76%       ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [==================77%       ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [==================78%       ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [===================79%      ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [===================80%      ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [===================81%      ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [===================82%      ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [====================83%     ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [====================84%     ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [====================85%     ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=====================86%    ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=====================87%    ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=====================88%    ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=====================89%    ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [======================90%   ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [======================91%   ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [======================92%   ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=======================93%  ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=======================94%  ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=======================95%  ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [=======================96%  ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [========================97% ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [========================98% ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [========================99% ] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [========================100%] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[2/6] [========================100%] systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite
+[3/6] Executing 'cuda_api_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls   Avg (ns)     Med (ns)    Min (ns)   Max (ns)   StdDev (ns)            Name
+ --------  ---------------  ---------  -----------  -----------  ---------  ---------  -----------  -------------------------
+     35.3        233475641          6   38912606.8   23448446.5   20660785  109145788   34693772.4  cudaEventSynchronize
+     29.6        195827057          1  195827057.0  195827057.0  195827057  195827057          0.0  cudaStreamCreateWithFlags
+     20.1        132793948          4   33198487.0   41181650.0    4392444   46038204   19370609.7  cuLibraryLoadData
+     10.5         69173398         13    5321030.6    3931904.0      56040   21520096    5607114.3  cudaStreamSynchronize
+      1.2          8146082          2    4073041.0    4073041.0    1048655    7097427    4277127.7  cudaMemcpyAsync
+      1.1          7340139          6    1223356.5    1121533.0     999111    1644874     264986.1  cudaMemcpy
+      0.9          5676393         55     103207.1       5546.0       3293    2109550     350754.0  cudaLaunchKernel
+      0.7          4729740          7     675677.1     331916.0       7996    2569861     867535.8  cudaFree
+      0.2          1371083          6     228513.8     241059.0       4829     342563     119778.3  cudaMalloc
+      0.2          1315874         17      77404.4      14304.0       1680    1008709     242377.4  cudaMemsetAsync
+      0.1           590432         11      53675.6        105.0         84     584181     175952.1  cuKernelGetFunction
+      0.0           321427         23      13975.1       2725.0        288      82517      24844.0  cudaEventRecord
+      0.0           125722        838        150.0        104.0         62       7573        358.8  cuGetProcAddress_v2
+      0.0           114160         11      10378.2       5993.0       4287      41057      10801.6  cuLaunchKernel
+      0.0            57789          5      11557.8       8507.0       1043      38036      15230.0  cuLibraryGetKernel
+      0.0            18523          4       4630.8       2336.5       1700      12150       5036.7  cuInit
+      0.0            17306         18        961.4        362.0        241       4866       1399.3  cudaEventCreateWithFlags
+      0.0            17052          4       4263.0       3935.5       1133       8048       2873.0  cudaDeviceSynchronize
+      0.0            16720         20        836.0        583.5        445       3055        728.0  cudaEventDestroy
+      0.0            16142          3       5380.7        356.0        121      15665       8907.3  cuModuleGetLoadingMode
+      0.0            10778          1      10778.0      10778.0      10778      10778          0.0  cudaStreamDestroy
+      0.0             9868         55        179.4         76.0         61       2072        385.1  cuStreamGetCaptureInfo_v2
+      0.0             9051          1       9051.0       9051.0       9051       9051          0.0  cudaEventQuery
+      0.0             4928          2       2464.0       2464.0        461       4467       2832.7  cudaEventCreate
+      0.0             1128          2        564.0        564.0        207        921        504.9  cudaGetDriverEntryPoint
+
+[4/6] Executing 'cuda_gpu_kern_sum' stats report
+
+ Time (%)  Total Time (ns)  Instances   Avg (ns)    Med (ns)   Min (ns)  Max (ns)  StdDev (ns)                                                  Name
+ --------  ---------------  ---------  ----------  ----------  --------  --------  -----------  ----------------------------------------------------------------------------------------------------
+     46.6        140881582         11  12807416.5  12960842.0  10241432  15668094    1632246.1  void <unnamed>::shared_gemm_kernel<(int)32>(Shape, const float *, const float *, float *)
+     15.0         45428307         11   4129846.1   4124636.0   3882400   4322297     149344.1  void <unnamed>::register_gemm_kernel<(int)4>(Shape, const float *, const float *, float *)
+     10.2         30942754         11   2812977.6   2852657.0   2519287   3248970     195467.5  void <unnamed>::vectorized_gemm_kernel<(bool)0>(Shape, const float *, const float *, const float *,…
+     10.0         30293743         11   2753976.6   2927376.0   2215900   2994063     279633.9  void <unnamed>::double_buffer_gemm_kernel<(bool)0>(Shape, const float *, const float *, float *)
+      9.8         29629719         11   2693610.8   2870032.0   1952384   3395592     461648.5  void <unnamed>::double_buffer_gemm_kernel<(bool)1>(Shape, const float *, const float *, float *)
+      8.3         25002916         11   2272992.4   2593429.0   1290859   2600949     534240.6  void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_nn_align1>(T1::Params)
+
+[5/6] Executing 'cuda_gpu_mem_time_sum' stats report
+
+ Time (%)  Total Time (ns)  Count  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)           Operation
+ --------  ---------------  -----  ---------  ---------  --------  --------  -----------  ----------------------------
+     55.8          7805120      2  3902560.0  3902560.0    797619   7007501    4391049.7  [CUDA memcpy Host-to-Device]
+     43.6          6089754      6  1014959.0   925440.5    820402   1348457     212754.4  [CUDA memcpy Device-to-Host]
+      0.6            80447     17     4732.2      608.0       352     12480       5715.3  [CUDA memset]
+
+[6/6] Executing 'cuda_gpu_mem_size_sum' stats report
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)           Operation
+ ----------  -----  --------  --------  --------  --------  -----------  ----------------------------
+     75.497      2    37.749    37.749     8.389    67.109       41.521  [CUDA memcpy Host-to-Device]
+     50.343     17     2.961     0.001     0.001     8.389        4.132  [CUDA memset]
+     50.332      6     8.389     8.389     8.389     8.389        0.000  [CUDA memcpy Device-to-Host]
+
+Generated:
+	/workspace/gemm-kernel-optimization/results/profiling/final/systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.nsys-rep
+	/workspace/gemm-kernel-optimization/results/profiling/final/systems-512x4096x4096-v2-32_v3-4x4_v4_v5-serial_v5_cublas.sqlite

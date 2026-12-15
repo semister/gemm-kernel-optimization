@@ -1,0 +1,174 @@
+.tools/nsight/opt/nvidia/nsight-systems/2026.1.3/bin/nsys profile --trace=cuda --sample=none --cpuctxsw=none --stats=true --output results/profiling/final/systems-1024x1024x1024-v6-fp16_cublas-fp16 '/workspace/gemm-kernel-optimization/build/gemm_bench' --shape 1024 1024 1024 --warmup 2 --batches 1 --algorithm v6-fp16,cublas-fp16 --iterations 8
+
+algorithm,m,n,k,batch,warmup,iterations,elapsed_ms,latency_ms,tflops,checked_elements,max_abs_error,max_normalized_error
+v6_wmma_fp16,1024,1024,1024,1,2,8,1.611647964,0.2014559954,10.65981503,128,5.654507549e-05,0.1279334933
+cublas_fp16_acc32,1024,1024,1024,1,2,8,0.4721919894,0.05902399868,36.38322879,128,5.654507549e-05,0.1279334933
+Collecting data...
+Generating '/tmp/nsys-report-3724.qdstrm'
+
+[1/6] [0%                          ] systems-1024x1024x1024-v6-fp16_cublas-fp16.nsys-rep
+[1/6] [0%                          ] systems-1024x1024x1024-v6-fp16_cublas-fp16.nsys-rep
+[1/6] [5%                          ] systems-1024x1024x1024-v6-fp16_cublas-fp16.nsys-rep
+[1/6] [6%                          ] systems-1024x1024x1024-v6-fp16_cublas-fp16.nsys-rep
+[1/6] [7%                          ] systems-1024x1024x1024-v6-fp16_cublas-fp16.nsys-rep
+[1/6] [===========53%              ] systems-1024x1024x1024-v6-fp16_cublas-fp16.nsys-rep
+[1/6] [============54%             ] systems-1024x1024x1024-v6-fp16_cublas-fp16.nsys-rep
+[1/6] [========================100%] systems-1024x1024x1024-v6-fp16_cublas-fp16.nsys-rep
+[1/6] [========================100%] systems-1024x1024x1024-v6-fp16_cublas-fp16.nsys-rep
+
+[2/6] [0%                          ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [1%                          ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [2%                          ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [3%                          ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [4%                          ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [5%                          ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [6%                          ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [7%                          ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [8%                          ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [9%                          ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [10%                         ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [11%                         ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [12%                         ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [13%                         ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [14%                         ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=15%                        ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=16%                        ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=17%                        ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [==18%                       ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [==19%                       ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [==20%                       ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [==21%                       ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [===22%                      ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [===23%                      ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [===24%                      ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [====25%                     ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [====26%                     ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [====27%                     ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [====28%                     ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=====29%                    ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=====30%                    ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=====31%                    ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=====32%                    ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [======33%                   ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [======34%                   ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [======35%                   ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=======36%                  ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=======37%                  ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=======38%                  ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=======39%                  ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [========40%                 ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [========41%                 ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [========42%                 ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=========43%                ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=========44%                ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=========45%                ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=========46%                ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [==========47%               ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [==========48%               ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [==========49%               ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [===========50%              ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [===========51%              ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [===========52%              ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [===========53%              ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [============54%             ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [============55%             ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [============56%             ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [============57%             ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=============58%            ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=============59%            ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=============60%            ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [==============61%           ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [==============62%           ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [==============63%           ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [==============64%           ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [===============65%          ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [===============66%          ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [===============67%          ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [================68%         ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [================69%         ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [================70%         ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [================71%         ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=================72%        ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=================73%        ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=================74%        ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [==================75%       ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [==================76%       ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [==================77%       ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [==================78%       ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [===================79%      ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [===================80%      ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [===================81%      ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [===================82%      ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [====================83%     ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [====================84%     ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [====================85%     ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=====================86%    ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=====================87%    ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=====================88%    ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=====================89%    ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [======================90%   ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [======================91%   ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [======================92%   ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=======================93%  ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=======================94%  ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=======================95%  ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [=======================96%  ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [========================97% ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [========================98% ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [========================99% ] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [========================100%] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[2/6] [========================100%] systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite
+[3/6] Executing 'cuda_api_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls   Avg (ns)     Med (ns)    Min (ns)   Max (ns)   StdDev (ns)            Name
+ --------  ---------------  ---------  -----------  -----------  ---------  ---------  -----------  -------------------------
+     47.6        153276701          1  153276701.0  153276701.0  153276701  153276701          0.0  cudaStreamCreateWithFlags
+     45.6        146726421          6   24454403.5   21698320.5    7131667   57809322   18447241.4  cuLibraryLoadData
+      2.7          8645713         11     785973.9        117.0         93    8643765    2606134.5  cuKernelGetFunction
+      1.0          3141819          7     448831.3     196877.0       6206    2041004     708418.2  cudaFree
+      0.8          2647282         11     240662.0       4189.0       3123    2595312     780958.4  cudaLaunchKernel
+      0.6          2043329          2    1021664.5    1021664.5     432988    1610341     832514.3  cudaEventSynchronize
+      0.4          1413228          2     706614.0     706614.0     696832     716396      13833.8  cudaMemcpy
+      0.4          1354575          6     225762.5     254603.0       2089     331074     113720.6  cudaMalloc
+      0.3          1084270          5     216854.0     132353.0      83755     465791     167442.6  cudaStreamSynchronize
+      0.3           877248          2     438624.0     438624.0      15851     861397     597891.3  cudaMemsetAsync
+      0.2           495666          2     247833.0     247833.0     247465     248201        520.4  cudaMemcpyAsync
+      0.0           120680         11      10970.9       4979.0       3481      70293      19701.9  cuLaunchKernel
+      0.0           107909        838        128.8        101.0         60        775         83.7  cuGetProcAddress_v2
+      0.0            69631          7       9947.3       8073.0        762      32121      10525.2  cuLibraryGetKernel
+      0.0            16770          4       4192.5       3230.0       1817       8493       3147.9  cudaEventRecord
+      0.0            12814          4       3203.5       3177.5        469       5990       2412.7  cudaDeviceSynchronize
+      0.0            10330         20        516.5        321.5        235       2149        513.3  cudaEventDestroy
+      0.0             9137          3       3045.7        240.0        121       8776       4963.0  cuModuleGetLoadingMode
+      0.0             8530          4       2132.5       2084.5       1328       3033        847.6  cuInit
+      0.0             8048         18        447.1        236.0        199       2400        545.2  cudaEventCreateWithFlags
+      0.0             4986          2       2493.0       2493.0        500       4486       2818.5  cudaEventCreate
+      0.0             4746          1       4746.0       4746.0       4746       4746          0.0  cudaStreamDestroy
+      0.0              866          2        433.0        433.0        186        680        349.3  cudaGetDriverEntryPoint
+
+[4/6] Executing 'cuda_gpu_kern_sum' stats report
+
+ Time (%)  Total Time (ns)  Instances  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)                                             Name
+ --------  ---------------  ---------  --------  --------  --------  --------  -----------  ------------------------------------------------------------------------------------------
+     79.2          2309561         11  209960.1  198394.0    195481    289431      28224.1  void <unnamed>::wmma_gemm_kernel<__half>(Shape, const T1 *, const T1 *, float *)
+     20.8           605100         11   55009.1   54943.0     54270     55870        533.0  void cutlass::Kernel2<cutlass_80_tensorop_s16816gemm_f16_64x64_32x6_nn_align8>(T1::Params)
+
+[5/6] Executing 'cuda_gpu_mem_time_sum' stats report
+
+ Time (%)  Total Time (ns)  Count  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)           Operation
+ --------  ---------------  -----  --------  --------  --------  --------  -----------  ----------------------------
+     83.2           997248      2  498624.0  498624.0    485648    511600      18350.8  [CUDA memcpy Device-to-Host]
+     15.7           188123      2   94061.5   94061.5     80446    107677      19255.2  [CUDA memcpy Host-to-Device]
+      1.1            13184      2    6592.0    6592.0      6464      6720        181.0  [CUDA memset]
+
+[6/6] Executing 'cuda_gpu_mem_size_sum' stats report
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)           Operation
+ ----------  -----  --------  --------  --------  --------  -----------  ----------------------------
+      8.389      2     4.194     4.194     4.194     4.194        0.000  [CUDA memcpy Device-to-Host]
+      8.389      2     4.194     4.194     4.194     4.194        0.000  [CUDA memset]
+      4.194      2     2.097     2.097     2.097     2.097        0.000  [CUDA memcpy Host-to-Device]
+
+Generated:
+	/workspace/gemm-kernel-optimization/results/profiling/final/systems-1024x1024x1024-v6-fp16_cublas-fp16.nsys-rep
+	/workspace/gemm-kernel-optimization/results/profiling/final/systems-1024x1024x1024-v6-fp16_cublas-fp16.sqlite

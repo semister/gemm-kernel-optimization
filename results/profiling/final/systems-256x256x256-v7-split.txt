@@ -1,0 +1,168 @@
+.tools/nsight/opt/nvidia/nsight-systems/2026.1.3/bin/nsys profile --trace=cuda --sample=none --cpuctxsw=none --stats=true --output results/profiling/final/systems-256x256x256-v7-split '/workspace/gemm-kernel-optimization/build/gemm_bench' --shape 256 256 256 --warmup 2 --batches 1 --algorithm v7-split --iterations 8
+
+algorithm,m,n,k,batch,warmup,iterations,elapsed_ms,latency_ms,tflops,checked_elements,max_abs_error,max_normalized_error
+v7_separate_bias_silu,256,256,256,1,2,8,0.2568959892,0.03211199865,1.044918828,128,3.585044229e-06,0.03499897068
+Collecting data...
+Generating '/tmp/nsys-report-1632.qdstrm'
+
+[1/6] [0%                          ] systems-256x256x256-v7-split.nsys-rep
+[1/6] [0%                          ] systems-256x256x256-v7-split.nsys-rep
+[1/6] [6%                          ] systems-256x256x256-v7-split.nsys-rep
+[1/6] [7%                          ] systems-256x256x256-v7-split.nsys-rep
+[1/6] [===========53%              ] systems-256x256x256-v7-split.nsys-rep
+[1/6] [========================100%] systems-256x256x256-v7-split.nsys-rep
+[1/6] [========================100%] systems-256x256x256-v7-split.nsys-rep
+
+[2/6] [0%                          ] systems-256x256x256-v7-split.sqlite
+[2/6] [1%                          ] systems-256x256x256-v7-split.sqlite
+[2/6] [2%                          ] systems-256x256x256-v7-split.sqlite
+[2/6] [3%                          ] systems-256x256x256-v7-split.sqlite
+[2/6] [4%                          ] systems-256x256x256-v7-split.sqlite
+[2/6] [5%                          ] systems-256x256x256-v7-split.sqlite
+[2/6] [6%                          ] systems-256x256x256-v7-split.sqlite
+[2/6] [7%                          ] systems-256x256x256-v7-split.sqlite
+[2/6] [8%                          ] systems-256x256x256-v7-split.sqlite
+[2/6] [9%                          ] systems-256x256x256-v7-split.sqlite
+[2/6] [10%                         ] systems-256x256x256-v7-split.sqlite
+[2/6] [11%                         ] systems-256x256x256-v7-split.sqlite
+[2/6] [12%                         ] systems-256x256x256-v7-split.sqlite
+[2/6] [13%                         ] systems-256x256x256-v7-split.sqlite
+[2/6] [14%                         ] systems-256x256x256-v7-split.sqlite
+[2/6] [=15%                        ] systems-256x256x256-v7-split.sqlite
+[2/6] [=16%                        ] systems-256x256x256-v7-split.sqlite
+[2/6] [=17%                        ] systems-256x256x256-v7-split.sqlite
+[2/6] [==18%                       ] systems-256x256x256-v7-split.sqlite
+[2/6] [==19%                       ] systems-256x256x256-v7-split.sqlite
+[2/6] [==20%                       ] systems-256x256x256-v7-split.sqlite
+[2/6] [==21%                       ] systems-256x256x256-v7-split.sqlite
+[2/6] [===22%                      ] systems-256x256x256-v7-split.sqlite
+[2/6] [===23%                      ] systems-256x256x256-v7-split.sqlite
+[2/6] [===24%                      ] systems-256x256x256-v7-split.sqlite
+[2/6] [====25%                     ] systems-256x256x256-v7-split.sqlite
+[2/6] [====26%                     ] systems-256x256x256-v7-split.sqlite
+[2/6] [====27%                     ] systems-256x256x256-v7-split.sqlite
+[2/6] [====28%                     ] systems-256x256x256-v7-split.sqlite
+[2/6] [=====29%                    ] systems-256x256x256-v7-split.sqlite
+[2/6] [=====30%                    ] systems-256x256x256-v7-split.sqlite
+[2/6] [=====31%                    ] systems-256x256x256-v7-split.sqlite
+[2/6] [=====32%                    ] systems-256x256x256-v7-split.sqlite
+[2/6] [======33%                   ] systems-256x256x256-v7-split.sqlite
+[2/6] [======34%                   ] systems-256x256x256-v7-split.sqlite
+[2/6] [======35%                   ] systems-256x256x256-v7-split.sqlite
+[2/6] [=======36%                  ] systems-256x256x256-v7-split.sqlite
+[2/6] [=======37%                  ] systems-256x256x256-v7-split.sqlite
+[2/6] [=======38%                  ] systems-256x256x256-v7-split.sqlite
+[2/6] [=======39%                  ] systems-256x256x256-v7-split.sqlite
+[2/6] [========40%                 ] systems-256x256x256-v7-split.sqlite
+[2/6] [========41%                 ] systems-256x256x256-v7-split.sqlite
+[2/6] [========42%                 ] systems-256x256x256-v7-split.sqlite
+[2/6] [=========43%                ] systems-256x256x256-v7-split.sqlite
+[2/6] [=========44%                ] systems-256x256x256-v7-split.sqlite
+[2/6] [=========45%                ] systems-256x256x256-v7-split.sqlite
+[2/6] [=========46%                ] systems-256x256x256-v7-split.sqlite
+[2/6] [==========47%               ] systems-256x256x256-v7-split.sqlite
+[2/6] [==========48%               ] systems-256x256x256-v7-split.sqlite
+[2/6] [==========49%               ] systems-256x256x256-v7-split.sqlite
+[2/6] [===========50%              ] systems-256x256x256-v7-split.sqlite
+[2/6] [===========51%              ] systems-256x256x256-v7-split.sqlite
+[2/6] [===========52%              ] systems-256x256x256-v7-split.sqlite
+[2/6] [===========53%              ] systems-256x256x256-v7-split.sqlite
+[2/6] [============54%             ] systems-256x256x256-v7-split.sqlite
+[2/6] [============55%             ] systems-256x256x256-v7-split.sqlite
+[2/6] [============56%             ] systems-256x256x256-v7-split.sqlite
+[2/6] [============57%             ] systems-256x256x256-v7-split.sqlite
+[2/6] [=============58%            ] systems-256x256x256-v7-split.sqlite
+[2/6] [=============59%            ] systems-256x256x256-v7-split.sqlite
+[2/6] [=============60%            ] systems-256x256x256-v7-split.sqlite
+[2/6] [==============61%           ] systems-256x256x256-v7-split.sqlite
+[2/6] [==============62%           ] systems-256x256x256-v7-split.sqlite
+[2/6] [==============63%           ] systems-256x256x256-v7-split.sqlite
+[2/6] [==============64%           ] systems-256x256x256-v7-split.sqlite
+[2/6] [===============65%          ] systems-256x256x256-v7-split.sqlite
+[2/6] [===============66%          ] systems-256x256x256-v7-split.sqlite
+[2/6] [===============67%          ] systems-256x256x256-v7-split.sqlite
+[2/6] [================68%         ] systems-256x256x256-v7-split.sqlite
+[2/6] [================69%         ] systems-256x256x256-v7-split.sqlite
+[2/6] [================70%         ] systems-256x256x256-v7-split.sqlite
+[2/6] [================71%         ] systems-256x256x256-v7-split.sqlite
+[2/6] [=================72%        ] systems-256x256x256-v7-split.sqlite
+[2/6] [=================73%        ] systems-256x256x256-v7-split.sqlite
+[2/6] [=================74%        ] systems-256x256x256-v7-split.sqlite
+[2/6] [==================75%       ] systems-256x256x256-v7-split.sqlite
+[2/6] [==================76%       ] systems-256x256x256-v7-split.sqlite
+[2/6] [==================77%       ] systems-256x256x256-v7-split.sqlite
+[2/6] [==================78%       ] systems-256x256x256-v7-split.sqlite
+[2/6] [===================79%      ] systems-256x256x256-v7-split.sqlite
+[2/6] [===================80%      ] systems-256x256x256-v7-split.sqlite
+[2/6] [===================81%      ] systems-256x256x256-v7-split.sqlite
+[2/6] [===================82%      ] systems-256x256x256-v7-split.sqlite
+[2/6] [====================83%     ] systems-256x256x256-v7-split.sqlite
+[2/6] [====================84%     ] systems-256x256x256-v7-split.sqlite
+[2/6] [====================85%     ] systems-256x256x256-v7-split.sqlite
+[2/6] [=====================86%    ] systems-256x256x256-v7-split.sqlite
+[2/6] [=====================87%    ] systems-256x256x256-v7-split.sqlite
+[2/6] [=====================88%    ] systems-256x256x256-v7-split.sqlite
+[2/6] [=====================89%    ] systems-256x256x256-v7-split.sqlite
+[2/6] [======================90%   ] systems-256x256x256-v7-split.sqlite
+[2/6] [======================91%   ] systems-256x256x256-v7-split.sqlite
+[2/6] [======================92%   ] systems-256x256x256-v7-split.sqlite
+[2/6] [=======================93%  ] systems-256x256x256-v7-split.sqlite
+[2/6] [=======================94%  ] systems-256x256x256-v7-split.sqlite
+[2/6] [=======================95%  ] systems-256x256x256-v7-split.sqlite
+[2/6] [=======================96%  ] systems-256x256x256-v7-split.sqlite
+[2/6] [========================97% ] systems-256x256x256-v7-split.sqlite
+[2/6] [========================98% ] systems-256x256x256-v7-split.sqlite
+[2/6] [========================99% ] systems-256x256x256-v7-split.sqlite
+[2/6] [========================100%] systems-256x256x256-v7-split.sqlite
+[2/6] [========================100%] systems-256x256x256-v7-split.sqlite
+[3/6] Executing 'cuda_api_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls   Avg (ns)     Med (ns)    Min (ns)   Max (ns)   StdDev (ns)            Name
+ --------  ---------------  ---------  -----------  -----------  ---------  ---------  -----------  -------------------------
+     95.5        172698943          1  172698943.0  172698943.0  172698943  172698943          0.0  cudaStreamCreateWithFlags
+      1.8          3169875         33      96056.8       4151.0       2874    1691038     367440.1  cudaLaunchKernel
+      1.6          2851235          8     356404.4       3384.5       1006    2538263     884221.2  cudaFree
+      0.4           712121          1     712121.0     712121.0     712121     712121          0.0  cudaMemsetAsync
+      0.4           703188          7     100455.4       5980.0       1750     358494     165065.1  cudaMalloc
+      0.1           163712          1     163712.0     163712.0     163712     163712          0.0  cudaEventSynchronize
+      0.1           156424          4      39106.0      40211.0      28012      47990       8697.3  cudaStreamSynchronize
+      0.1           125574        838        149.8         98.0         62      16962        588.6  cuGetProcAddress_v2
+      0.0            82659          1      82659.0      82659.0      82659      82659          0.0  cudaMemcpy
+      0.0            67572          3      22524.0      13375.0       7800      46397      20861.7  cudaMemcpyAsync
+      0.0            12480         18        693.3        251.0        208       4525       1156.1  cudaEventCreateWithFlags
+      0.0             9660          4       2415.0       2259.5       1631       3510        927.9  cuInit
+      0.0             8566          2       4283.0       4283.0       1864       6702       3421.0  cudaEventRecord
+      0.0             8252          3       2750.7        296.0        124       7832       4401.4  cuModuleGetLoadingMode
+      0.0             7361         20        368.1        300.5        162       1055        214.2  cudaEventDestroy
+      0.0             6114          4       1528.5       1778.0        406       2152        769.0  cudaDeviceSynchronize
+      0.0             3297          1       3297.0       3297.0       3297       3297          0.0  cudaStreamDestroy
+      0.0             3173          2       1586.5       1586.5        540       2633       1480.0  cudaEventCreate
+      0.0              828          2        414.0        414.0        168        660        347.9  cudaGetDriverEntryPoint
+
+[4/6] Executing 'cuda_gpu_kern_sum' stats report
+
+ Time (%)  Total Time (ns)  Instances  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)                                                  Name
+ --------  ---------------  ---------  --------  --------  --------  --------  -----------  ----------------------------------------------------------------------------------------------------
+     89.9           208443         11   18949.4   18911.0     18815     19136        116.3  void <unnamed>::vectorized_gemm_kernel<(bool)0>(Shape, const float *, const float *, const float *,…
+      5.5            12736         11    1157.8    1056.0      1056      2080        306.2  <unnamed>::bias_kernel(float *, const float *, int, unsigned long)
+      4.6            10559         11     959.9     960.0       928      1088         45.3  <unnamed>::silu_kernel(float *, unsigned long)
+
+[5/6] Executing 'cuda_gpu_mem_time_sum' stats report
+
+ Time (%)  Total Time (ns)  Count  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)           Operation
+ --------  ---------------  -----  --------  --------  --------  --------  -----------  ----------------------------
+     50.8            24160      1   24160.0   24160.0     24160     24160          0.0  [CUDA memcpy Device-to-Host]
+     47.5            22591      3    7530.3   10751.0       448     11392       6141.8  [CUDA memcpy Host-to-Device]
+      1.7              800      1     800.0     800.0       800       800          0.0  [CUDA memset]
+
+[6/6] Executing 'cuda_gpu_mem_size_sum' stats report
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)           Operation
+ ----------  -----  --------  --------  --------  --------  -----------  ----------------------------
+      0.525      3     0.175     0.262     0.001     0.262        0.151  [CUDA memcpy Host-to-Device]
+      0.262      1     0.262     0.262     0.262     0.262        0.000  [CUDA memcpy Device-to-Host]
+      0.262      1     0.262     0.262     0.262     0.262        0.000  [CUDA memset]
+
+Generated:
+	/workspace/gemm-kernel-optimization/results/profiling/final/systems-256x256x256-v7-split.nsys-rep
+	/workspace/gemm-kernel-optimization/results/profiling/final/systems-256x256x256-v7-split.sqlite
