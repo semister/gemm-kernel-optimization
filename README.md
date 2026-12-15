@@ -91,3 +91,10 @@ Nsight Systems 记录 kernel 延迟和启动次数。Nsight Compute 为 V0–V7 
 - [NVIDIA cuBLAS 12.8](https://docs.nvidia.com/cuda/archive/12.8.2/cublas/index.html)。
 - [NVIDIA CUTLASS](https://github.com/NVIDIA/cutlass)。
 - [NVIDIA Nsight Compute Profiling Guide](https://docs.nvidia.com/nsight-compute/ProfilingGuide/)。
+
+## 从课程练习到投影形状
+
+- 2025-05-30 · [从二维线程坐标到一个输出元素](docs/research/2025-05-30-thread-coordinates.md)
+- 2026-10-14 · [三维输入怎样与二维投影权重相乘？](docs/research/2026-10-14-projection-shapes.md)
+
+两份早期材料于 2026 年 12 月 15 日按课程报告和学习记录整理。V0–V7 的开发与测量日期见[版本来源](HISTORY.md)。
